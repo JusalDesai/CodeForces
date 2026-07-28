@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 46 | 15 |
+| 61 | 18 |
 
 ---
 
@@ -14,19 +14,22 @@
 
 - [*special](#special) (1)
 - [binary search](#binary-search) (2)
-- [brute force](#brute-force) (8)
-- [constructive algorithms](#constructive-algorithms) (8)
+- [brute force](#brute-force) (13)
+- [constructive algorithms](#constructive-algorithms) (9)
 - [data structures](#data-structures) (1)
 - [dp](#dp) (2)
 - [games](#games) (1)
-- [greedy](#greedy) (10)
-- [implementation](#implementation) (22)
-- [math](#math) (22)
+- [graph matchings](#graph-matchings) (1)
+- [greedy](#greedy) (11)
+- [implementation](#implementation) (32)
+- [math](#math) (27)
 - [number theory](#number-theory) (2)
 - [probabilities](#probabilities) (1)
 - [schedules](#schedules) (1)
+- [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (1)
-- [strings](#strings) (7)
+- [strings](#strings) (11)
+- [two pointers](#two-pointers) (1)
 
 ---
 
@@ -50,8 +53,13 @@
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
 | 189A | [Cut Ribbon](https://codeforces.com/contest/189/problem/A) | 1300 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/189/A%20-%20Cut%20Ribbon/solution.c) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/231/A%20-%20Team/solution.py) |
+| 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.c) |
+| 271A | [Beautiful Year](https://codeforces.com/contest/271/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/271/A%20-%20Beautiful%20Year/solution.c) |
+| 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.c) |
+| 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.c) |
 | 2009A | [Minimize!](https://codeforces.com/contest/2009/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2009/A%20-%20Minimize!/solution.c) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.c) |
+| 2193A | [DBMB and the Array](https://codeforces.com/contest/2193/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2193/A%20-%20DBMB%20and%20the%20Array/solution.c) |
 | 2229A | [Slimes on a Line](https://codeforces.com/contest/2229/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2229/A%20-%20Slimes%20on%20a%20Line/solution.c) |
 | 2233A | [AI Project Development](https://codeforces.com/contest/2233/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2233/A%20-%20AI%20Project%20Development/solution.c) |
 | 2234B | [Palindrome, Twelve and Two Terms](https://codeforces.com/contest/2234/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2234/B%20-%20Palindrome%2C%20Twelve%20and%20Two%20Terms/solution.c) |
@@ -61,6 +69,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.py) |
+| 266B | [Queue at the School](https://codeforces.com/contest/266/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/266/B%20-%20Queue%20at%20the%20School/solution.c) |
 | 1916A | [2023](https://codeforces.com/contest/1916/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1916/A%20-%202023/solution.c) |
 | 2188A | [Divisible Permutation](https://codeforces.com/contest/2188/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/2188/A%20-%20Divisible%20Permutation/solution.py) |
 | 2227C | [Snowfall](https://codeforces.com/contest/2227/problem/C) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2227/C%20-%20Snowfall/solution.c) |
@@ -88,11 +97,18 @@
 |---|---------|------------|----------|
 | 2237A | [Destroying Towers](https://codeforces.com/contest/2237/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2237/A%20-%20Destroying%20Towers/solution.c) |
 
+### graph matchings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 266B | [Queue at the School](https://codeforces.com/contest/266/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/266/B%20-%20Queue%20at%20the%20School/solution.c) |
+
 ### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/231/A%20-%20Team/solution.py) |
+| 1367B | [Even Array](https://codeforces.com/contest/1367/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1367/B%20-%20Even%20Array/solution.c) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.py) |
 | 2007B | [Index and Maximum Value](https://codeforces.com/contest/2007/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2007/B%20-%20Index%20and%20Maximum%20Value/solution.c) |
 | 2193B | [Reverse a Permutation](https://codeforces.com/contest/2193/problem/B) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/2193/B%20-%20Reverse%20a%20Permutation/solution.py) |
@@ -107,21 +123,31 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 41A | [Translation](https://codeforces.com/contest/41/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/41/A%20-%20Translation/solution.c) |
 | 59A | [Word](https://codeforces.com/contest/59/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/59/A%20-%20Word/solution.c) |
 | 110A | [Nearly Lucky Number](https://codeforces.com/contest/110/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/110/A%20-%20Nearly%20Lucky%20Number/solution.c) |
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/118/A%20-%20String%20Task/solution.c) |
+| 136A | [Presents](https://codeforces.com/contest/136/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/136/A%20-%20Presents/solution.c) |
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.py) |
 | 152A | [Marks](https://codeforces.com/contest/152/problem/A) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/152/A%20-%20Marks/solution.c) |
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/158/A%20-%20Next%20Round/solution.c) |
 | 233A | [Perfect Permutation](https://codeforces.com/contest/233/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/233/A%20-%20Perfect%20Permutation/solution.py) |
+| 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.c) |
 | 263A | [Beautiful Matrix](https://codeforces.com/contest/263/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/263/A%20-%20Beautiful%20Matrix/solution.c) |
+| 266A | [Stones on the Table](https://codeforces.com/contest/266/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/266/A%20-%20Stones%20on%20the%20Table/solution.c) |
+| 266B | [Queue at the School](https://codeforces.com/contest/266/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/266/B%20-%20Queue%20at%20the%20School/solution.c) |
+| 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.c) |
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.c) |
 | 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/486/A%20-%20Calculating%20Function/solution.c) |
+| 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.c) |
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.c) |
 | 1367A | [Short Substrings](https://codeforces.com/contest/1367/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1367/A%20-%20Short%20Substrings/solution.c) |
+| 1669A | [Division?](https://codeforces.com/contest/1669/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1669/A%20-%20Division%3F/solution.c) |
+| 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.c) |
 | 1742A | [Sum](https://codeforces.com/contest/1742/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1742/A%20-%20Sum/solution.c) |
 | 1791A | [Codeforces Checking](https://codeforces.com/contest/1791/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1791/A%20-%20Codeforces%20Checking/solution.c) |
 | 1807A | [Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1807/A%20-%20Plus%20or%20Minus/solution.c) |
+| 1814A | [Coins](https://codeforces.com/contest/1814/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1814/A%20-%20Coins/solution.c) |
 | 1829B | [Blank Space](https://codeforces.com/contest/1829/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1829/B%20-%20Blank%20Space/solution.c) |
 | 1850A | [To My Critics](https://codeforces.com/contest/1850/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1850/A%20-%20To%20My%20Critics/solution.c) |
 | 1916A | [2023](https://codeforces.com/contest/1916/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1916/A%20-%202023/solution.c) |
@@ -139,15 +165,20 @@
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.py) |
 | 233A | [Perfect Permutation](https://codeforces.com/contest/233/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/233/A%20-%20Perfect%20Permutation/solution.py) |
 | 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/486/A%20-%20Calculating%20Function/solution.c) |
+| 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.c) |
+| 1328A | [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1328/A%20-%20Divisibility%20Problem/solution.c) |
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.c) |
 | 1352C | [K-th Not Divisible by n](https://codeforces.com/contest/1352/problem/C) | 1200 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1352/C%20-%20K-th%20Not%20Divisible%20by%20n/solution.c) |
+| 1367B | [Even Array](https://codeforces.com/contest/1367/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1367/B%20-%20Even%20Array/solution.c) |
 | 1374B | [Multiply by 2, divide by 6](https://codeforces.com/contest/1374/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1374/B%20-%20Multiply%20by%202%2C%20divide%20by%206/solution.c) |
+| 1814A | [Coins](https://codeforces.com/contest/1814/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1814/A%20-%20Coins/solution.c) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.py) |
 | 1916A | [2023](https://codeforces.com/contest/1916/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1916/A%20-%202023/solution.c) |
 | 1950C | [Clock Conversion](https://codeforces.com/contest/1950/problem/C) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1950/C%20-%20Clock%20Conversion/solution.c) |
 | 2000A | [Primary Task](https://codeforces.com/contest/2000/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2000/A%20-%20Primary%20Task/solution.c) |
 | 2009A | [Minimize!](https://codeforces.com/contest/2009/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2009/A%20-%20Minimize!/solution.c) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.c) |
+| 2193A | [DBMB and the Array](https://codeforces.com/contest/2193/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2193/A%20-%20DBMB%20and%20the%20Array/solution.c) |
 | 2225A | [A Number Between Two Others](https://codeforces.com/contest/2225/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2225/A%20-%20A%20Number%20Between%20Two%20Others/solution.c) |
 | 2227C | [Snowfall](https://codeforces.com/contest/2227/problem/C) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2227/C%20-%20Snowfall/solution.c) |
 | 2229A | [Slimes on a Line](https://codeforces.com/contest/2229/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2229/A%20-%20Slimes%20on%20a%20Line/solution.c) |
@@ -176,6 +207,12 @@
 |---|---------|------------|----------|
 | 2237A | [Destroying Towers](https://codeforces.com/contest/2237/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2237/A%20-%20Destroying%20Towers/solution.c) |
 
+### shortest paths
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 266B | [Queue at the School](https://codeforces.com/contest/266/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/266/B%20-%20Queue%20at%20the%20School/solution.c) |
+
 ### sortings
 
 | # | Problem | Difficulty | Solution |
@@ -186,13 +223,23 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 41A | [Translation](https://codeforces.com/contest/41/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/41/A%20-%20Translation/solution.c) |
 | 59A | [Word](https://codeforces.com/contest/59/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/59/A%20-%20Word/solution.c) |
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.c) |
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/118/A%20-%20String%20Task/solution.c) |
+| 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.c) |
+| 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.c) |
 | 1367A | [Short Substrings](https://codeforces.com/contest/1367/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1367/A%20-%20Short%20Substrings/solution.c) |
+| 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.c) |
 | 1791A | [Codeforces Checking](https://codeforces.com/contest/1791/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1791/A%20-%20Codeforces%20Checking/solution.c) |
 | 2000A | [Primary Task](https://codeforces.com/contest/2000/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2000/A%20-%20Primary%20Task/solution.c) |
 | 2236B | [Tatar TV Show](https://codeforces.com/contest/2236/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2236/B%20-%20Tatar%20TV%20Show/solution.c) |
+
+### two pointers
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2000B | [Seating in a Bus](https://codeforces.com/contest/2000/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2000/B%20-%20Seating%20in%20a%20Bus/solution.c) |
 
 ---
 
