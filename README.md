@@ -6,28 +6,78 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 2 |
+| 12 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [math](#math) (1)
-- [number theory](#number-theory) (1)
+- [binary search](#binary-search) (1)
+- [brute force](#brute-force) (4)
+- [constructive algorithms](#constructive-algorithms) (3)
+- [dp](#dp) (1)
+- [greedy](#greedy) (3)
+- [implementation](#implementation) (3)
+- [math](#math) (7)
 
 ---
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1352C | [K-th Not Divisible by n](https://codeforces.com/contest/1352/problem/C) | 1200 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1352/C%20-%20K-th%20Not%20Divisible%20by%20n/solution.c) |
+
+### brute force
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
+| 189A | [Cut Ribbon](https://codeforces.com/contest/189/problem/A) | 1300 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/189/A%20-%20Cut%20Ribbon/solution.c) |
+| 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/231/A%20-%20Team/solution.py) |
+| 2234B | [Palindrome, Twelve and Two Terms](https://codeforces.com/contest/2234/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2234/B%20-%20Palindrome%2C%20Twelve%20and%20Two%20Terms/solution.c) |
+
+### constructive algorithms
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.py) |
+| 2188A | [Divisible Permutation](https://codeforces.com/contest/2188/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/2188/A%20-%20Divisible%20Permutation/solution.py) |
+| 2234B | [Palindrome, Twelve and Two Terms](https://codeforces.com/contest/2234/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2234/B%20-%20Palindrome%2C%20Twelve%20and%20Two%20Terms/solution.c) |
+
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 189A | [Cut Ribbon](https://codeforces.com/contest/189/problem/A) | 1300 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/189/A%20-%20Cut%20Ribbon/solution.c) |
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/231/A%20-%20Team/solution.py) |
+| 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.py) |
+| 2193B | [Reverse a Permutation](https://codeforces.com/contest/2193/problem/B) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/2193/B%20-%20Reverse%20a%20Permutation/solution.py) |
+
+### implementation
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.py) |
+| 233A | [Perfect Permutation](https://codeforces.com/contest/233/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/233/A%20-%20Perfect%20Permutation/solution.py) |
+| 1742A | [Sum](https://codeforces.com/contest/1742/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1742/A%20-%20Sum/solution.c) |
 
 ### math
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 1828B | [Permutation Swap](https://codeforces.com/contest/1828/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1828/B%20-%20Permutation%20Swap/solution.c) |
-
-### number theory
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 1828B | [Permutation Swap](https://codeforces.com/contest/1828/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1828/B%20-%20Permutation%20Swap/solution.c) |
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
+| 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.py) |
+| 233A | [Perfect Permutation](https://codeforces.com/contest/233/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/233/A%20-%20Perfect%20Permutation/solution.py) |
+| 1352C | [K-th Not Divisible by n](https://codeforces.com/contest/1352/problem/C) | 1200 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1352/C%20-%20K-th%20Not%20Divisible%20by%20n/solution.c) |
+| 1374B | [Multiply by 2, divide by 6](https://codeforces.com/contest/1374/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1374/B%20-%20Multiply%20by%202%2C%20divide%20by%206/solution.c) |
+| 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.py) |
+| 2234B | [Palindrome, Twelve and Two Terms](https://codeforces.com/contest/2234/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2234/B%20-%20Palindrome%2C%20Twelve%20and%20Two%20Terms/solution.c) |
 
 ---
 
