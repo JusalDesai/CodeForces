@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 295 | 28 |
+| 296 | 28 |
 
 ---
 
@@ -15,7 +15,7 @@
 - [*special](#special) (2)
 - [binary search](#binary-search) (10)
 - [bitmasks](#bitmasks) (3)
-- [brute force](#brute-force) (50)
+- [brute force](#brute-force) (51)
 - [combinatorics](#combinatorics) (6)
 - [constructive algorithms](#constructive-algorithms) (38)
 - [data structures](#data-structures) (9)
@@ -27,7 +27,7 @@
 - [geometry](#geometry) (2)
 - [graph matchings](#graph-matchings) (3)
 - [graphs](#graphs) (3)
-- [greedy](#greedy) (105)
+- [greedy](#greedy) (106)
 - [hashing](#hashing) (3)
 - [implementation](#implementation) (138)
 - [interactive](#interactive) (1)
@@ -36,7 +36,7 @@
 - [probabilities](#probabilities) (2)
 - [schedules](#schedules) (1)
 - [shortest paths](#shortest-paths) (2)
-- [sortings](#sortings) (35)
+- [sortings](#sortings) (36)
 - [strings](#strings) (44)
 - [ternary search](#ternary-search) (1)
 - [two pointers](#two-pointers) (10)
@@ -114,6 +114,7 @@
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.c) |
 | 1973A | [Chess For Three](https://codeforces.com/contest/1973/problem/A) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1973/A%20-%20Chess%20For%20Three/solution.c) |
 | 2009A | [Minimize!](https://codeforces.com/contest/2009/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2009/A%20-%20Minimize!/solution.c) |
+| 2031B | [Penchick and Satay Sticks](https://codeforces.com/contest/2031/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2031/B%20-%20Penchick%20and%20Satay%20Sticks/solution.c) |
 | 2033B | [Sakurako and Water](https://codeforces.com/contest/2033/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2033/B%20-%20Sakurako%20and%20Water/solution.c) |
 | 2044A | [Easy Problem](https://codeforces.com/contest/2044/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2044/A%20-%20Easy%20Problem/solution.c) |
 | 2047B | [Replace Character](https://codeforces.com/contest/2047/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2047/B%20-%20Replace%20Character/solution.c) |
@@ -352,6 +353,7 @@
 | 1988B | [Make Majority](https://codeforces.com/contest/1988/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1988/B%20-%20Make%20Majority/solution.c) |
 | 2007B | [Index and Maximum Value](https://codeforces.com/contest/2007/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2007/B%20-%20Index%20and%20Maximum%20Value/solution.c) |
 | 2013B | [Battle for Survive](https://codeforces.com/contest/2013/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2013/B%20-%20Battle%20for%20Survive/solution.c) |
+| 2031B | [Penchick and Satay Sticks](https://codeforces.com/contest/2031/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2031/B%20-%20Penchick%20and%20Satay%20Sticks/solution.c) |
 | 2033B | [Sakurako and Water](https://codeforces.com/contest/2033/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2033/B%20-%20Sakurako%20and%20Water/solution.c) |
 | 2035B | [Everyone Loves Tres](https://codeforces.com/contest/2035/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2035/B%20-%20Everyone%20Loves%20Tres/solution.c) |
 | 2047B | [Replace Character](https://codeforces.com/contest/2047/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2047/B%20-%20Replace%20Character/solution.c) |
@@ -735,6 +737,7 @@
 | 1915F | [Greetings](https://codeforces.com/contest/1915/problem/F) | 1500 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1915/F%20-%20Greetings/solution.c) |
 | 1918B | [Minimize Inversions](https://codeforces.com/contest/1918/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1918/B%20-%20Minimize%20Inversions/solution.c) |
 | 1971A | [My First Sorting Problem](https://codeforces.com/contest/1971/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1971/A%20-%20My%20First%20Sorting%20Problem/solution.c) |
+| 2031B | [Penchick and Satay Sticks](https://codeforces.com/contest/2031/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2031/B%20-%20Penchick%20and%20Satay%20Sticks/solution.c) |
 | 2060C | [Game of Mathletes](https://codeforces.com/contest/2060/problem/C) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2060/C%20-%20Game%20of%20Mathletes/solution.c) |
 | 2167A | [Square?](https://codeforces.com/contest/2167/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2167/A%20-%20Square%3F/solution.c) |
 | 2167C | [Isamatdin and His Magic Wand!](https://codeforces.com/contest/2167/problem/C) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2167/C%20-%20Isamatdin%20and%20His%20Magic%20Wand!/solution.c) |
