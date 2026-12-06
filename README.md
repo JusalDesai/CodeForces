@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 296 | 28 |
+| 297 | 28 |
 
 ---
 
@@ -31,7 +31,7 @@
 - [hashing](#hashing) (3)
 - [implementation](#implementation) (138)
 - [interactive](#interactive) (1)
-- [math](#math) (114)
+- [math](#math) (115)
 - [number theory](#number-theory) (19)
 - [probabilities](#probabilities) (2)
 - [schedules](#schedules) (1)
@@ -619,6 +619,7 @@
 | 1873B | [Good Kid](https://codeforces.com/contest/1873/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1873/B%20-%20Good%20Kid/solution.c) |
 | 1873C | [Target Practice](https://codeforces.com/contest/1873/problem/C) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1873/C%20-%20Target%20Practice/solution.c) |
 | 1877A | [Goals of Victory](https://codeforces.com/contest/1877/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1877/A%20-%20Goals%20of%20Victory/solution.c) |
+| 1878C | [Vasilije in Cacak](https://codeforces.com/contest/1878/problem/C) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1878/C%20-%20Vasilije%20in%20Cacak/solution.c) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.c) |
 | 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [Python 3](https://github.com/JusalDesai/CodeForces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.py) |
 | 1916A | [2023](https://codeforces.com/contest/1916/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1916/A%20-%202023/solution.c) |
