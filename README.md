@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 284 | 28 |
+| 285 | 28 |
 
 ---
 
@@ -17,7 +17,7 @@
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (48)
 - [combinatorics](#combinatorics) (5)
-- [constructive algorithms](#constructive-algorithms) (37)
+- [constructive algorithms](#constructive-algorithms) (38)
 - [data structures](#data-structures) (9)
 - [dfs and similar](#dfs-and-similar) (3)
 - [divide and conquer](#divide-and-conquer) (1)
@@ -31,7 +31,7 @@
 - [hashing](#hashing) (3)
 - [implementation](#implementation) (137)
 - [interactive](#interactive) (1)
-- [math](#math) (111)
+- [math](#math) (112)
 - [number theory](#number-theory) (18)
 - [probabilities](#probabilities) (2)
 - [schedules](#schedules) (1)
@@ -164,6 +164,7 @@
 | 1916A | [2023](https://codeforces.com/contest/1916/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1916/A%20-%202023/solution.c) |
 | 1918B | [Minimize Inversions](https://codeforces.com/contest/1918/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1918/B%20-%20Minimize%20Inversions/solution.c) |
 | 1927B | [Following the String](https://codeforces.com/contest/1927/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1927/B%20-%20Following%20the%20String/solution.c) |
+| 1992C | [Gorilla and Permutation](https://codeforces.com/contest/1992/problem/C) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1992/C%20-%20Gorilla%20and%20Permutation/solution.c) |
 | 2013B | [Battle for Survive](https://codeforces.com/contest/2013/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2013/B%20-%20Battle%20for%20Survive/solution.c) |
 | 2033B | [Sakurako and Water](https://codeforces.com/contest/2033/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2033/B%20-%20Sakurako%20and%20Water/solution.c) |
 | 2072B | [Having Been a Treasurer in the Past, I Help Goblins Deceive](https://codeforces.com/contest/2072/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2072/B%20-%20Having%20Been%20a%20Treasurer%20in%20the%20Past%2C%20I%20Help%20Goblins%20Deceive/solution.c) |
@@ -604,6 +605,7 @@
 | 1950C | [Clock Conversion](https://codeforces.com/contest/1950/problem/C) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1950/C%20-%20Clock%20Conversion/solution.c) |
 | 1973A | [Chess For Three](https://codeforces.com/contest/1973/problem/A) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1973/A%20-%20Chess%20For%20Three/solution.c) |
 | 1985D | [Manhattan Circle](https://codeforces.com/contest/1985/problem/D) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1985/D%20-%20Manhattan%20Circle/solution.c) |
+| 1992C | [Gorilla and Permutation](https://codeforces.com/contest/1992/problem/C) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1992/C%20-%20Gorilla%20and%20Permutation/solution.c) |
 | 1996A | [Legs](https://codeforces.com/contest/1996/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1996/A%20-%20Legs/solution.c) |
 | 1999A | [A+B Again?](https://codeforces.com/contest/1999/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1999/A%20-%20A%2BB%20Again%3F/solution.c) |
 | 2000A | [Primary Task](https://codeforces.com/contest/2000/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2000/A%20-%20Primary%20Task/solution.c) |
