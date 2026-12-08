@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 283 | 28 |
+| 284 | 28 |
 
 ---
 
@@ -21,7 +21,7 @@
 - [data structures](#data-structures) (9)
 - [dfs and similar](#dfs-and-similar) (3)
 - [divide and conquer](#divide-and-conquer) (1)
-- [dp](#dp) (15)
+- [dp](#dp) (16)
 - [expression parsing](#expression-parsing) (1)
 - [games](#games) (5)
 - [geometry](#geometry) (1)
@@ -29,7 +29,7 @@
 - [graphs](#graphs) (3)
 - [greedy](#greedy) (93)
 - [hashing](#hashing) (3)
-- [implementation](#implementation) (136)
+- [implementation](#implementation) (137)
 - [interactive](#interactive) (1)
 - [math](#math) (111)
 - [number theory](#number-theory) (18)
@@ -217,6 +217,7 @@
 | 580A | [Kefa and First Steps](https://codeforces.com/contest/580/problem/A) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/580/A%20-%20Kefa%20and%20First%20Steps/solution.c) |
 | 706B | [Interesting drink](https://codeforces.com/contest/706/problem/B) | 1100 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/706/B%20-%20Interesting%20drink/solution.c) |
 | 996A | [Hit the Lottery](https://codeforces.com/contest/996/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/996/A%20-%20Hit%20the%20Lottery/solution.c) |
+| 1206B | [Make Product Equal One](https://codeforces.com/contest/1206/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1206/B%20-%20Make%20Product%20Equal%20One/solution.c) |
 | 1343C | [Alternating Subsequence](https://codeforces.com/contest/1343/problem/C) | 1200 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1343/C%20-%20Alternating%20Subsequence/solution.c) |
 | 1472B | [Fair Division](https://codeforces.com/contest/1472/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1472/B%20-%20Fair%20Division/solution.c) |
 | 1472C | [Long Jumps](https://codeforces.com/contest/1472/problem/C) | 1100 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1472/C%20-%20Long%20Jumps/solution.c) |
@@ -447,6 +448,7 @@
 | 977B | [Two-gram](https://codeforces.com/contest/977/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/977/B%20-%20Two-gram/solution.c) |
 | 1005B | [Delete from the Left](https://codeforces.com/contest/1005/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1005/B%20-%20Delete%20from%20the%20Left/solution.c) |
 | 1030A | [In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1030/A%20-%20In%20Search%20of%20an%20Easy%20Problem/solution.c) |
+| 1206B | [Make Product Equal One](https://codeforces.com/contest/1206/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1206/B%20-%20Make%20Product%20Equal%20One/solution.c) |
 | 1335C | [Two Teams Composing](https://codeforces.com/contest/1335/problem/C) | 1100 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1335/C%20-%20Two%20Teams%20Composing/solution.c) |
 | 1337B | [Kana and Dragon Quest game](https://codeforces.com/contest/1337/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1337/B%20-%20Kana%20and%20Dragon%20Quest%20game/solution.c) |
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.c) |
