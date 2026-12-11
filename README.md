@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 302 | 29 |
+| 303 | 29 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (2)
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (3)
 - [binary search](#binary-search) (10)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (51)
@@ -57,6 +57,7 @@
 |---|---------|------------|----------|
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.c) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.c) |
+| 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.c) |
 
 ### binary search
 
