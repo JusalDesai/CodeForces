@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 306 | 29 |
+| 307 | 29 |
 
 ---
 
@@ -24,7 +24,7 @@
 - [divide and conquer](#divide-and-conquer) (1)
 - [dp](#dp) (19)
 - [expression parsing](#expression-parsing) (1)
-- [games](#games) (5)
+- [games](#games) (6)
 - [geometry](#geometry) (2)
 - [graph matchings](#graph-matchings) (3)
 - [graphs](#graphs) (4)
@@ -258,6 +258,7 @@
 | 1373B | [01 Game](https://codeforces.com/contest/1373/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1373/B%20-%2001%20Game/solution.c) |
 | 1858A | [Buttons](https://codeforces.com/contest/1858/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1858/A%20-%20Buttons/solution.c) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.c) |
+| 1972B | [Coin Games](https://codeforces.com/contest/1972/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1972/B%20-%20Coin%20Games/solution.c) |
 | 2060C | [Game of Mathletes](https://codeforces.com/contest/2060/problem/C) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2060/C%20-%20Game%20of%20Mathletes/solution.c) |
 | 2237A | [Destroying Towers](https://codeforces.com/contest/2237/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2237/A%20-%20Destroying%20Towers/solution.c) |
 
