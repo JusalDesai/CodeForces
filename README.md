@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 292 | 28 |
+| 293 | 29 |
 
 ---
 
@@ -19,14 +19,14 @@
 - [combinatorics](#combinatorics) (5)
 - [constructive algorithms](#constructive-algorithms) (38)
 - [data structures](#data-structures) (9)
-- [dfs and similar](#dfs-and-similar) (4)
+- [dfs and similar](#dfs-and-similar) (5)
 - [divide and conquer](#divide-and-conquer) (1)
 - [dp](#dp) (18)
 - [expression parsing](#expression-parsing) (1)
 - [games](#games) (5)
 - [geometry](#geometry) (1)
 - [graph matchings](#graph-matchings) (3)
-- [graphs](#graphs) (5)
+- [graphs](#graphs) (6)
 - [greedy](#greedy) (93)
 - [hashing](#hashing) (3)
 - [implementation](#implementation) (141)
@@ -39,6 +39,7 @@
 - [sortings](#sortings) (37)
 - [strings](#strings) (41)
 - [ternary search](#ternary-search) (1)
+- [trees](#trees) (1)
 - [two pointers](#two-pointers) (9)
 
 ---
@@ -200,6 +201,7 @@
 | 489B | [BerSU Ball](https://codeforces.com/contest/489/problem/B) | 1200 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/489/B%20-%20BerSU%20Ball/solution.c) |
 | 500A | [New Year Transportation](https://codeforces.com/contest/500/problem/A) | 1000 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/500/A%20-%20New%20Year%20Transportation/solution.c) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/520/B%20-%20Two%20Buttons/solution.c) |
+| 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.c) |
 | 1593B | [Make it Divisible by 25](https://codeforces.com/contest/1593/problem/B) | 900 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1593/B%20-%20Make%20it%20Divisible%20by%2025/solution.c) |
 
 ### divide and conquer
@@ -267,6 +269,7 @@
 |---|---------|------------|----------|
 | 500A | [New Year Transportation](https://codeforces.com/contest/500/problem/A) | 1000 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/500/A%20-%20New%20Year%20Transportation/solution.c) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/520/B%20-%20Two%20Buttons/solution.c) |
+| 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.c) |
 | 1472C | [Long Jumps](https://codeforces.com/contest/1472/problem/C) | 1100 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1472/C%20-%20Long%20Jumps/solution.c) |
 | 1475C | [Ball in Berland](https://codeforces.com/contest/1475/problem/C) | 1400 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1475/C%20-%20Ball%20in%20Berland/solution.c) |
 | 2295E | [Division Path](https://codeforces.com/contest/2295/problem/E) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2295/E%20-%20Division%20Path/solution.c) |
@@ -785,6 +788,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1996A | [Legs](https://codeforces.com/contest/1996/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/1996/A%20-%20Legs/solution.c) |
+
+### trees
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 580C | [Kefa and Park](https://codeforces.com/contest/580/problem/C) | 1500 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/580/C%20-%20Kefa%20and%20Park/solution.c) |
 
 ### two pointers
 
