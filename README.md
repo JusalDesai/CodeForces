@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 316 | 29 |
+| 317 | 29 |
 
 ---
 
@@ -16,7 +16,7 @@
 - [Uncategorized](#uncategorized) (6)
 - [binary search](#binary-search) (10)
 - [bitmasks](#bitmasks) (3)
-- [brute force](#brute-force) (52)
+- [brute force](#brute-force) (53)
 - [combinatorics](#combinatorics) (7)
 - [constructive algorithms](#constructive-algorithms) (38)
 - [data structures](#data-structures) (10)
@@ -28,16 +28,16 @@
 - [geometry](#geometry) (2)
 - [graph matchings](#graph-matchings) (3)
 - [graphs](#graphs) (4)
-- [greedy](#greedy) (107)
+- [greedy](#greedy) (108)
 - [hashing](#hashing) (3)
-- [implementation](#implementation) (145)
+- [implementation](#implementation) (146)
 - [interactive](#interactive) (1)
 - [math](#math) (120)
 - [number theory](#number-theory) (20)
 - [probabilities](#probabilities) (2)
 - [schedules](#schedules) (1)
 - [shortest paths](#shortest-paths) (2)
-- [sortings](#sortings) (37)
+- [sortings](#sortings) (38)
 - [strings](#strings) (46)
 - [ternary search](#ternary-search) (1)
 - [two pointers](#two-pointers) (13)
@@ -141,6 +141,7 @@
 | 2280A | [Are They the Same?](https://codeforces.com/contest/2280/problem/A) | 1000 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2280/A%20-%20Are%20They%20the%20Same%3F/solution.c) |
 | 2288A | [Youmu Konpaku and the Duel](https://codeforces.com/contest/2288/problem/A) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2288/A%20-%20Youmu%20Konpaku%20and%20the%20Duel/solution.c) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.c) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.c) |
 
 ### combinatorics
 
@@ -402,6 +403,7 @@
 | 2278B | [Stakes and Shapes](https://codeforces.com/contest/2278/problem/B) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2278/B%20-%20Stakes%20and%20Shapes/solution.c) |
 | 2278C | [Math and Physics](https://codeforces.com/contest/2278/problem/C) | 1000 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2278/C%20-%20Math%20and%20Physics/solution.c) |
 | 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.c) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.c) |
 | 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.c) |
 
 ### hashing
@@ -560,6 +562,7 @@
 | 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2290/A%20-%20Three%20Piles/solution.c) |
 | 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.c) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.c) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.c) |
 | 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.c) |
 
 ### interactive
@@ -779,6 +782,7 @@
 | 2167C | [Isamatdin and His Magic Wand!](https://codeforces.com/contest/2167/problem/C) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2167/C%20-%20Isamatdin%20and%20His%20Magic%20Wand!/solution.c) |
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | 800 | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.c) |
 | 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.c) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [GNU C11](https://github.com/JusalDesai/CodeForces/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.c) |
 
 ### strings
 
